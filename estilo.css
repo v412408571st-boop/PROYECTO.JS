@@ -1,0 +1,105 @@
+/* Fondo general con degradado suave */
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #fbc2eb 0%, #a6c1ee 100%);
+    font-family: 'Poppins', sans-serif; /* Fuente moderna para textos normales */
+}
+
+/* La tarjeta principal */
+.sobre {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+    text-align: center;
+    max-width: 400px;
+    position: relative;
+}
+
+.brillos {
+    font-size: 24px;
+    margin-bottom: 10px;
+    animation: destello 2s infinite alternate;
+}
+
+/* Letra cursiva para el título */
+.titulo-elegante {
+    font-family: 'Dancing Script', cursive;
+    color: #d81b60;
+    font-size: 42px;
+    margin: 0 0 10px 0;
+}
+
+.intro {
+    color: #555;
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+/* Botón decorado */
+#abrir-carta {
+    background: linear-gradient(45deg, #ff758c, #ff7eb3);
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    font-size: 16px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-weight: bold;
+    box-shadow: 0 5px 15px rgba(255, 117, 140, 0.4);
+    transition: all 0.3s ease;
+}
+
+/* Qué pasa cuando el mouse pasa por encima del botón */
+#abrir-carta:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(255, 117, 140, 0.6);
+}
+
+/* Estilos para el mensaje oculto */
+.oculto {
+    display: none;
+}
+
+.mostrar {
+    display: block;
+    margin-top: 25px;
+    border-top: 2px dashed #ffccd5;
+    padding-top: 20px;
+    animation: aparecer 1s ease-in; /* Hace que el texto aparezca suavemente */
+}
+
+/* Letra cursiva para el mensaje de amor */
+.texto-romantico {
+    font-family: 'Dancing Script', cursive;
+    font-size: 30px;
+    color: #ad1457;
+    line-height: 1.4;
+}
+
+.corazones-flotantes {
+    font-size: 30px;
+    margin-top: 15px;
+    animation: flotar 3s ease-in-out infinite;
+}
+
+/* --------- ANIMACIONES --------- */
+@keyframes destello {
+    from { opacity: 0.5; transform: scale(0.9); }
+    to { opacity: 1; transform: scale(1.1); }
+}
+
+@keyframes flotar {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+    100% { transform: translateY(0px); }
+}
+
+@keyframes aparecer {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
